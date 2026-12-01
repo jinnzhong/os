@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Art Consumption 2026"
-date: 2026-10-31
+date: 2026-11-30
 categories: tracking
 robots: noindex
 ---
@@ -702,6 +702,83 @@ robots: noindex
 
 ||||||
 |---|---|---|---|---|
+|11/01|📃|Just Right (2026)|Gina Ochsner|One Story|
+|11/01|📽️|Klara and the Sun (2026)|Taika Waititi|Taika Waititi & Daivi Waller|
+|11/01|📺|It: Welcome to Derry (2025-) "A Story of Derry"|Tazbah Chavez|Cherie Dimaline & Jasmyne Flournoy|
+|11/02|📃|Lost Sons (1983)|James Salter|Grand Street|
+|11/02|📃|Nadine at Forty (1996)|Hilary Mantel|Granta|
+|11/02|📃|Sparrow (2022)|George Saunders|Liberation Day|
+|11/02|📃|The School (1976)|Donald Barthelme|Amateurs|
+|11/03|📃|Reticence of Lady Anne (1910)|Saki|Reginald in Russia and Other Sketches|
+|11/03|📃|The Umbrella Man (1981)|Roald Dahl|The Australian Women's Weekly|
+|11/03|📃|The Babysitter (1969)|Robert Coover|Pricksongs & Descants|
+|11/03|📃|The Axolotl (1956)|Julio Cortázar|Final de Juego|
+|11/03|📃|Men Animals Vines (1970)|Silvina Ocampo|Los días de la noche|
+|11/03|📃|The Tower (1955)|Marghantia Laski|The Third Ghost Book|
+|11/03|📃|The Girls (2004)|Joy Williams|Idaho Review|
+|11/03|📃|Gospel (2020)|Carys Davies|Granta|
+|11/03|📃|Experience (2013)|Tessa Hadley|New Yorker|
+|11/04|📃|Blue Beard (1697)|Charles Perrault||
+|11/05|📃|Bluebeard's Egg (1983)|Margaret Atwood|Bluebeard's Egg|
+|11/05|📃|The Summer People (2011)|Kelly Link|Tin House|
+|11/05|📃|The Baby Carrier Built for Men: FAQs for Commando™ (2022)|Derek Andersen|Catapult|
+|11/06|📃|Akhnilo (1981)|James Salter|Grand Street|
+|11/06|📃|Dusk (1984)[^15]|James Salter|Esquire|
+|11/06|📃|The Immortal (1947)|Jorge Luis Borges|Anales de Buenos Aires|
+|11/06|📃|Reversible (2016)|Courttia Newland|Sex And Death: Stories|
+|11/06|📃|Game (1965)|Donald Barthelm|New Yorker|
+|11/06|📃|Bullet in the Brain (1995)|Tobias Wolff|New Yorker|
+|11/06|📃|The Secret Miracle (1943)|Jorge Luis Borges|Sur|
+|11/06|📃|A Windmill in the West (1972)|Peter Carey|Meanjin|
+|11/07|📃|Via Negativa (1972)|James Salter|Paris Review|
+|11/07|📃|Akhnilo (1981)|James Salter|Grand Street|
+|11/07|📃|Dusk (1984)[^15]|James Salter|Esquire|
+|11/10|📖|Ancillary Justice (2013)|Ann Leckie||
+|11/15|📖|Ancillary Sword (2014)|Ann Leckie||
+|11/15|📃|Recitatif (1983)|Toni Morrison|Confirmation|
+|11/15|📃|A Certain Degree of Ownership (2022)|Jen Carson|Helter Skelter|
+|11/15|📃|The Future Husband (2010|A.J. Ashworth|Crannog|
+|11/15|📃|The Axolotl (1956)|Julio Cortázar|Final de Juego|
+|11/15|📃|The Man Who Shouted Teresa (1993)|Italo Calvino|Prina che tu dica|
+|11/16|📃|The Dream of the Consortium (1993)|Steven Millhauser|Harper's|
+|11/16|📃|The Death of Edward Lear (1971)|Donald Barthelme|New Yorker|
+|11/16|📃|Lake Like a River (2018)|Ho Sok Fong tr. Natascha Bruce|Granta|
+|11/18|📃|The Familiars (2009)|Micaela Morissette|Conjunctions|
+|11/18|📃|_____ (2014)|Paul Trembley|Letters to Lovecraft|
+|11/19|📃|Health (1985)|Joy Williams|Tendril|
+|11/19|📃|Ersatz Panda (2018)|Lucy Iver|Granta|
+|11/19|📃|Enzo Ponza (2015)|Joanna Walsh|Granta
+|11/19|📃|Call Me If You Need Me (1999)|Raymond Carver|Granta|
+|11/20|📽️|Resident Evil (2026)|Zach Cregger|Zach Cregger & Shay Hatten|
+|11/21|📽️|Wildwood (2026)|Travis Knight|Chris Butler|
+|11/22|📽️|The Garden of Words (2013)|Makoto Shinkai|Makoto Shinkai|
+|11/22|📺|Dark Matter (2024-) S1E1 "Are You Happy in Your Life?"|Jakob Verbruggen|Blake Crouch|
+|11/23|📖|Ancillary Mercy (2015)|Ann Leckie||
+|11/23|📃|Beginners, Edited (2009)|Raymond Carver & Gordon Lish|Beginners|
+|11/24|📃|Late in Life (2013)|A.L. Kennedy|Granta|
+|11/24|📃|Roy Spivey (2007)|Miranda July|New Yorker|
+|11/24|📃|The Destruction of Goetheanum (1971)|James Salter|Paris Review|
+|11/24|📃|Dirt (19711971)|James Salter|Carolina Quarterly|
+|11/24|📃|_____ (2014)|Paul Trembley|Letters to Lovecraft|
+|11/25|📃|The Weatherman's Heart (2018)|Tessa Yang|Juked|
+|11/25|📃|Shit Cassandra Saw That She Didn't Tell the Trojans Because at That Point Fuck Them Anyway (2022)|Gwen E. Kirby|Shit Cassandra Saw|
+|11/25|📃|Customer Service at the Karaoke Don Quixote (2000)|Juan Martinez|McSweeney's|
+|11/25|📃|Bone Wars (2017)|Laura Citino|Ghost Parachute|
+|11/25|📃|The Logic of the Loaded Heart (2016)|Amber Sparks|Unfinished World|
+|11/25|📃|The Art of Losing (2020)|Julie Cadman-Kim|American Literary Review|
+|11/26|📰|The Reverse Centaur's Guide to Life After AI (2026)|Cory Doctorow||
+|11/26|📃|Simple Recipes (1997)|Madeleine Thien|Event|
+|11/27|📃|Four Days from Oregon (1999)|Madeleine Thien|Fiddlehead|
+|11/27|📃|Alchhemy (1999)|Madeleine Thien|Malahat|
+|11/27|📃|Dispatch (2004)|Madeleine Thien|Simple Recipes|
+|11/27|🎭|Beauty and the Beast (1994)|Alan Menken, Howard Ashman, and Tim Rice|Linda Woolverton|
+|11/28|📽️|Musk (2026)|Alex Gibney|Alex Gibney|
+
+## December 2026
+
+||||||
+|---|---|---|---|---|
+
 
 ## Numbers
 
@@ -717,7 +794,7 @@ robots: noindex
 |AUG |3   |52  |0   |1   |0   |0   |0   |11  |11  |1   |0   |0   |0   |16  |0   |0   |
 |SEP |1   |45  |0   |0   |0   |0   |0   |13  |3   |0   |0   |0   |0   |4   |0   |0   |
 |OCT |1   |75  |0   |0   |0   |0   |0   |20  |2   |1   |1   |2   |0   |1   |0   |0   |
-|NOV |0   |0   |0   |0   |0   |0   |0   |0   |0   |0   |0   |0   |0   |0   |0   |0   |
+|NOV |2   |59  |0   |1   |0   |0   |0   |2   |5   |1   |0   |0   |0   |0   |0   |0   |
 |DEC |0   |0   |0   |0   |0   |0   |0   |0   |0   |0   |0   |0   |0   |0   |0   |0   |
 |~~~|~~~|~~~|~~~|~~~|~~~|~~~|~~~|~~~|~~~|~~~|~~~|~~~|~~~|~~~|~~~|~~~|
 |TTL |0   |0   |0   |0   |0   |0   |0   |0   |0   |0   |0   |0   |0   |0   |0   |0   |
